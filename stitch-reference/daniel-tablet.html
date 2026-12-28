@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Daniel — Staff Software Engineer (Editorial Monograph - Tablet)</title>
+<!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: {
+              DEFAULT: '#FAF7F2',
+              card: '#FFFFFF',
+              subtle: '#F4EFEA',
+              border: '#E8E1D7',
+              line: '#EFEAE1'
+            },
+            espresso: {
+              DEFAULT: '#191614',
+              secondary: '#4A4642',
+              muted: '#7A756F'
+            },
+            terracotta: {
+              DEFAULT: '#8D3A1B',
+              hover: '#732F15',
+              soft: '#F6ECE6'
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="typography">
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FAF7F2;
+      color: #191614;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    .font-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+  </style>
+<style data-purpose="ui-elements">
+    /* Subtle custom pill tag styles */
+    .tech-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.35rem 0.75rem;
+      background-color: #F8F6F2;
+      border: 1px solid #EBE4D8;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: #36322E;
+      line-height: 1;
+      white-space: nowrap;
+    }
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: #8D3A1B;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-[#FAF7F2] text-espresso selection:bg-terracotta selection:text-white">
+<!-- BEGIN: MainContainer (Tablet Centered Canvas) -->
+<div class="max-w-[820px] mx-auto px-6 sm:px-10 py-6 sm:py-8 flex flex-col gap-12 sm:gap-14" data-purpose="tablet-viewport-container">
+<!-- BEGIN: TopNavbar -->
+<header class="flex flex-row items-center justify-between border-b border-paper-border/70 pb-5" data-purpose="site-header">
+<div class="flex items-center gap-4">
+<a class="font-editorial text-2xl font-bold tracking-tight text-espresso hover:opacity-85 transition-opacity" href="#hero">
+          ddaniel<span class="text-terracotta">.</span>me
+        </a>
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-paper-border bg-paper-subtle text-[11px] font-semibold tracking-wider text-espresso/90 uppercase">
+<span class="status-dot"></span>
+<span>Disponível para novos projetos</span>
+</div>
+</div>
+<!-- Tablet Navigation Links -->
+<nav aria-label="Navegação Principal" class="flex items-center gap-6 text-sm font-medium text-espresso-secondary">
+<a class="hover:text-terracotta transition-colors" href="#visao">Sobre</a>
+<a class="hover:text-terracotta transition-colors" href="#especialidades">Especialidades</a>
+<a class="hover:text-terracotta transition-colors" href="#contato">Contato</a>
+</nav>
+</header>
+<!-- END: TopNavbar -->
+<!-- BEGIN: HeroSection -->
+<section class="pt-2 sm:pt-4" data-purpose="hero-editorial" id="hero">
+<div class="flex items-center gap-2 text-xs font-semibold text-terracotta tracking-wide mb-4">
+<span class="status-dot"></span>
+<span>Engenharia de Software &amp; Arquitetura de Sistemas · São Paulo / Remoto</span>
+</div>
+<h1 class="font-editorial text-5xl sm:text-6xl font-medium tracking-tight text-espresso mb-6 leading-[1.12]">
+        Hi, I’m Daniel<span class="text-terracotta">.</span>
+</h1>
+<p class="text-lg sm:text-xl text-espresso-secondary leading-relaxed font-normal max-w-2xl mb-8">
+        Staff Software Engineer especializado em arquitetura de sistemas distribuídos de alta escala, infraestrutura resiliente e interfaces refinadas focadas na experiência do usuário.
+      </p>
+<!-- Action Buttons -->
+<div class="flex flex-row items-center gap-4">
+<a class="inline-flex items-center justify-center gap-2 bg-espresso hover:bg-black text-[#FAF7F2] font-medium text-sm px-6 py-3.5 rounded-lg transition shadow-sm" href="#contato">
+<span>Iniciar contato</span>
+<svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M19 14l-7 7m0 0l-7-7m7 7V3" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</a>
+<a class="inline-flex items-center justify-center gap-2 bg-transparent hover:bg-paper-subtle border border-paper-border text-espresso font-medium text-sm px-6 py-3.5 rounded-lg transition" href="https://linkedin.com/in/ddaniel" rel="noopener noreferrer" target="_blank">
+<span>LinkedIn</span>
+<svg aria-hidden="true" class="w-3.5 h-3.5 text-espresso/70" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M7 17L17 7m0 0H7m10 0v10" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</a>
+</div>
+</section>
+<!-- END: HeroSection -->
+<div class="w-full h-px bg-paper-border/80"></div>
+<!-- BEGIN: VisaoSection (Editorial 2-Column for Tablet) -->
+<section class="grid grid-cols-12 gap-8 items-start" data-purpose="vision-statement" id="visao">
+<!-- Left Column: Heading -->
+<div class="col-span-5">
+<span class="text-[11px] font-bold tracking-widest uppercase text-terracotta block mb-2">
+          Visão &amp; Atuação
+        </span>
+<h2 class="font-editorial text-3xl font-normal leading-snug text-espresso">
+          Prática, solidez e atenção aos detalhes.
+        </h2>
+</div>
+<!-- Right Column: Paragraphs -->
+<div class="col-span-7 flex flex-col gap-4 text-espresso-secondary text-sm sm:text-base leading-relaxed">
+<p>
+          Engenheiro de software sênior com mais de uma década projetando sistemas resilientes, pipelines de dados de alta vazão e interfaces com alto rigor visual e técnico. Minha abordagem une solidez de infraestrutura e obsessão pela velocidade e ergonomia para quem desenvolve e quem consome o produto.
+        </p>
+<p>
+          Acredito na simplicidade arquitetural que viabiliza manutenção a longo prazo, escolhas tecnológicas sustentáveis para o negócio e na entrega previsível de software robusto — da topologia de rede ao menor detalhe da interface.
+        </p>
+</div>
+</section>
+<!-- END: VisaoSection -->
+<div class="w-full h-px bg-paper-border/80"></div>
+<!-- BEGIN: EspecialidadesSection (Competências & Domínios) -->
+<section data-purpose="competencies-grid" id="especialidades">
+<div class="flex items-baseline justify-between mb-8">
+<div>
+<span class="text-[11px] font-bold tracking-widest uppercase text-terracotta block mb-2">
+            Áreas de Atuação
+          </span>
+<h2 class="font-editorial text-3xl font-normal text-espresso">
+            Competências &amp; Domínios Técnicos
+          </h2>
+</div>
+<p class="text-xs text-espresso-muted hidden sm:block">
+          Soluções completas de ponta a ponta
+        </p>
+</div>
+<!-- Tablet-Optimized Grid: 3 Clean Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+<!-- Card 01 -->
+<article class="bg-paper-card border border-paper-border rounded-xl p-6 flex flex-col justify-between shadow-[0_2px_8px_rgba(0,0,0,0.02)] hover:border-espresso/30 transition-all duration-200">
+<div>
+<div class="w-9 h-9 rounded-lg bg-terracotta-soft text-terracotta flex items-center justify-center mb-5">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24">
+<rect height="6" rx="2" width="18" x="3" y="4"></rect>
+<rect height="6" rx="2" width="18" x="3" y="14"></rect>
+<circle cx="7" cy="7" fill="currentColor" r="1"></circle>
+<circle cx="7" cy="17" fill="currentColor" r="1"></circle>
+</svg>
+</div>
+<p class="text-[10px] font-bold tracking-widest uppercase text-terracotta mb-2">01 / Backend &amp; Infra</p>
+<h3 class="font-editorial text-xl font-normal text-espresso mb-3 leading-snug">
+              Arquitetura &amp;<br/>Sistemas Críticos
+            </h3>
+<p class="text-xs text-espresso-secondary leading-relaxed mb-6">
+              Sistemas distribuídos, mensageria de alta taxa, tolerância a falhas, topologia cloud e serviços de baixa latência.
+            </p>
+</div>
+<div class="pt-4 border-t border-paper-line">
+<span class="text-[10px] font-semibold uppercase tracking-wider text-espresso-muted block mb-2.5">Tecnologias-chave</span>
+<div class="flex flex-wrap gap-1.5">
+<span class="tech-badge">Kafka</span>
+<span class="tech-badge">Kubernetes</span>
+<span class="tech-badge">PostgreSQL</span>
+<span class="tech-badge">Redis</span>
+<span class="tech-badge">Go</span>
+<span class="tech-badge">Docker</span>
+<span class="tech-badge">AWS / GCP</span>
+</div>
+</div>
+</article>
+<!-- Card 02 -->
+<article class="bg-paper-card border border-paper-border rounded-xl p-6 flex flex-col justify-between shadow-[0_2px_8px_rgba(0,0,0,0.02)] hover:border-espresso/30 transition-all duration-200">
+<div>
+<div class="w-9 h-9 rounded-lg bg-terracotta-soft text-terracotta flex items-center justify-center mb-5">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M8 9l-4 3 4 3m8-6l4 3-4 3M14 4l-4 16" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<p class="text-[10px] font-bold tracking-widest uppercase text-terracotta mb-2">02 / Engenharia &amp; Qualidade</p>
+<h3 class="font-editorial text-xl font-normal text-espresso mb-3 leading-snug">
+              Plataforma &amp;<br/>Eficiência Técnica
+            </h3>
+<p class="text-xs text-espresso-secondary leading-relaxed mb-6">
+              Arquitetura orientada a eventos, tipagem estrita, concorrência idiomática, observabilidade completa e automação de entrega.
+            </p>
+</div>
+<div class="pt-4 border-t border-paper-line">
+<span class="text-[10px] font-semibold uppercase tracking-wider text-espresso-muted block mb-2.5">Linguagens &amp; Plataforma</span>
+<div class="flex flex-wrap gap-1.5">
+<span class="tech-badge">Go</span>
+<span class="tech-badge">Rust</span>
+<span class="tech-badge">TypeScript</span>
+<span class="tech-badge">Node.js</span>
+<span class="tech-badge">Python</span>
+<span class="tech-badge">OpenTelemetry</span>
+<span class="tech-badge">SQL</span>
+</div>
+</div>
+</article>
+<!-- Card 03 -->
+<article class="bg-paper-card border border-paper-border rounded-xl p-6 flex flex-col justify-between shadow-[0_2px_8px_rgba(0,0,0,0.02)] hover:border-espresso/30 transition-all duration-200">
+<div>
+<div class="w-9 h-9 rounded-lg bg-terracotta-soft text-terracotta flex items-center justify-center mb-5">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<p class="text-[10px] font-bold tracking-widest uppercase text-terracotta mb-2">03 / Produto &amp; Interface</p>
+<h3 class="font-editorial text-xl font-normal text-espresso mb-3 leading-snug">
+              Design Systems &amp;<br/>Superfície
+            </h3>
+<p class="text-xs text-espresso-secondary leading-relaxed mb-6">
+              Construção de design systems modulares, acessibilidade WCAG, performance de renderização a 60fps e arquiteturas frontend escaláveis.
+            </p>
+</div>
+<div class="pt-4 border-t border-paper-line">
+<span class="text-[10px] font-semibold uppercase tracking-wider text-espresso-muted block mb-2.5">Ferramentas de Interface</span>
+<div class="flex flex-wrap gap-1.5">
+<span class="tech-badge">React</span>
+<span class="tech-badge">Next.js</span>
+<span class="tech-badge">TypeScript</span>
+<span class="tech-badge">Tailwind CSS</span>
+<span class="tech-badge">Web Performance</span>
+<span class="tech-badge">WCAG AA</span>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- END: EspecialidadesSection -->
+<div class="w-full h-px bg-paper-border/80"></div>
+<!-- BEGIN: ContatoSection -->
+<section class="space-y-6" data-purpose="contact-directory" id="contato">
+<div>
+<span class="text-[11px] font-bold tracking-widest uppercase text-terracotta block mb-2">
+          Contato &amp; Presença
+        </span>
+<h2 class="font-editorial text-4xl font-normal text-espresso mb-3">
+          Let’s connect<span class="text-terracotta">.</span>
+</h2>
+<p class="text-espresso-secondary text-sm sm:text-base leading-relaxed max-w-xl">
+          Seja para liderança técnica, consultoria em arquitetura distribuída ou projetos especiais — minha caixa de entrada está sempre aberta para boas conversas.
+        </p>
+</div>
+<!-- Editorial Link Rows Container -->
+<div class="bg-paper-card border border-paper-border rounded-xl divide-y divide-paper-line overflow-hidden shadow-[0_2px_6px_rgba(0,0,0,0.015)]">
+<!-- Row: E-mail -->
+<div class="px-6 py-4 flex items-center justify-between hover:bg-paper-subtle/40 transition-colors">
+<div class="w-24 text-[10px] font-bold tracking-wider uppercase text-espresso-muted">
+            E-MAIL
+          </div>
+<div class="flex-1 font-editorial text-lg text-espresso px-2">
+            daniel<span class="font-sans text-espresso-muted">@</span>ddaniel.me
+          </div>
+<div class="flex items-center gap-3">
+<button class="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-md border border-paper-border hover:bg-paper-subtle text-espresso transition" onclick="navigator.clipboard.writeText('daniel@ddaniel.me'); alert('E-mail copiado!');" title="Copiar e-mail" type="button">
+<svg class="w-3.5 h-3.5 text-espresso-muted" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<rect height="13" rx="2" ry="2" width="13" x="9" y="9"></rect>
+<path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+</svg>
+<span>Copiar</span>
+</button>
+<a class="inline-flex items-center gap-1 text-xs font-semibold tracking-wider uppercase text-terracotta hover:text-terracotta-hover transition" href="mailto:daniel@ddaniel.me">
+<span>Enviar Mensagem</span>
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24">
+<path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</a>
+</div>
+</div>
+<!-- Row: GitHub -->
+<div class="px-6 py-4 flex items-center justify-between hover:bg-paper-subtle/40 transition-colors">
+<div class="w-24 text-[10px] font-bold tracking-wider uppercase text-espresso-muted">
+            CÓDIGO
+          </div>
+<div class="flex-1 font-editorial text-lg text-espresso px-2">
+            github.com/ddaniel
+          </div>
+<div>
+<a class="inline-flex items-center gap-1 text-xs font-semibold tracking-wider uppercase text-espresso hover:text-terracotta transition" href="https://github.com/ddaniel" rel="noopener noreferrer" target="_blank">
+<span>Repositórios</span>
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M7 17L17 7m0 0H7m10 0v10" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</a>
+</div>
+</div>
+<!-- Row: Bluesky -->
+<div class="px-6 py-4 flex items-center justify-between hover:bg-paper-subtle/40 transition-colors">
+<div class="w-24 text-[10px] font-bold tracking-wider uppercase text-espresso-muted">
+            SOCIAL
+          </div>
+<div class="flex-1 font-editorial text-lg text-espresso px-2">
+            @ddaniel.bsky.social
+          </div>
+<div>
+<a class="inline-flex items-center gap-1 text-xs font-semibold tracking-wider uppercase text-espresso hover:text-terracotta transition" href="https://bsky.app" rel="noopener noreferrer" target="_blank">
+<span>Rede</span>
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M7 17L17 7m0 0H7m10 0v10" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</a>
+</div>
+</div>
+<!-- Row: LinkedIn -->
+<div class="px-6 py-4 flex items-center justify-between hover:bg-paper-subtle/40 transition-colors">
+<div class="w-24 text-[10px] font-bold tracking-wider uppercase text-espresso-muted">
+            REDE
+          </div>
+<div class="flex-1 font-editorial text-lg text-espresso px-2">
+            linkedin.com/in/ddaniel
+          </div>
+<div>
+<a class="inline-flex items-center gap-1 text-xs font-semibold tracking-wider uppercase text-espresso hover:text-terracotta transition" href="https://linkedin.com/in/ddaniel" rel="noopener noreferrer" target="_blank">
+<span>Perfil</span>
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M7 17L17 7m0 0H7m10 0v10" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</a>
+</div>
+</div>
+</div>
+<!-- Timezone & Working Notice -->
+<div class="flex items-center justify-between text-xs text-espresso-muted pt-2 px-1">
+<p>São Paulo / Remoto · Resposta habitual em até 24h úteis</p>
+<div class="flex items-center gap-2">
+<span class="status-dot"></span>
+<span class="font-semibold tracking-wider uppercase text-[11px] text-espresso/80">Horário de Brasília (UTC-3)</span>
+</div>
+</div>
+</section>
+<!-- END: ContatoSection -->
+<!-- BEGIN: Footer -->
+<footer class="pt-8 border-t border-paper-border flex flex-row items-center justify-between text-xs text-espresso-muted" data-purpose="site-footer">
+<p>
+<span class="font-editorial text-sm text-espresso font-semibold">ddaniel.me</span> — © 2025 Daniel. Todos os direitos reservados.
+      </p>
+<div class="flex items-center gap-6 font-medium text-espresso/80">
+<a class="hover:text-terracotta transition-colors" href="#visao">Sobre</a>
+<a class="hover:text-terracotta transition-colors" href="#especialidades">Especialidades</a>
+<a class="hover:text-terracotta transition-colors" href="#contato">Contato</a>
+</div>
+</footer>
+<!-- END: Footer -->
+</div>
+<!-- END: MainContainer -->
+</body></html>

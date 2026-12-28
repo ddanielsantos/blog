@@ -1,3 +1,74 @@
+/* Editorial Monograph — design tokens (Tailwind v4) */
 @import "tailwindcss";
 
-@custom-variant dark (&:where(.dark, .dark *));
+@source "../components/**/*.astro";
+@source "../layouts/**/*.astro";
+@source "../pages/**/*.astro";
+
+@theme {
+  /* Palette — fonte de verdade: tela "Produção" (Editorial Monograph) */
+  --color-surface: #faf7f2;
+  --color-surface-card: #ffffff;
+  --color-surface-subtle: #f4efe8;
+  --color-surface-border: #ddd6cc;
+  --color-border-hover: #c8bdb0;
+
+  --color-text-primary: #181614;
+  --color-text-secondary: #2a2724;
+  --color-text-muted: #57524c;
+
+  --color-accent: #8d3a1b;
+  --color-accent-soft: #fdeae2;
+  --color-accent-hover: #742c12;
+
+  --color-pill-bg: #ece7de;
+  --color-pill-border: #d9d2c5;
+  --color-pill-text: #252321;
+
+  /* Typography */
+  --font-serif:
+    "Playfair Display Variable", "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans:
+    "Plus Jakarta Sans Variable", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface font-sans text-text-primary antialiased;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--color-accent-soft);
+    color: var(--color-accent);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Estado "copiado" — fora de camadas para sobrepor os utilitários de cor */
+.copy-btn.is-copied {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}

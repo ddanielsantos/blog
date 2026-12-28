@@ -1,0 +1,52 @@
+---
+import { hero } from "../data/site";
+import Icon from "./Icon.astro";
+---
+
+<section
+    aria-labelledby="hero-title"
+    class="flex flex-col items-start pt-6 sm:pt-10"
+>
+    <!-- Kicker editorial -->
+    <div
+        class="mb-6 inline-flex items-start gap-2.5 text-xs font-medium text-text-secondary sm:text-sm"
+    >
+        <span
+            aria-hidden="true"
+            class="mt-1 h-2 w-2 shrink-0 rounded-full bg-accent sm:mt-1.5"
+        ></span>
+        <span>{hero.eyebrow}</span>
+    </div>
+
+    <h1
+        id="hero-title"
+        class="mb-6 font-serif text-5xl font-normal leading-[1.1] tracking-tight text-text-primary sm:text-6xl lg:text-7xl"
+    >
+        {hero.title}
+    </h1>
+
+    <p
+        class="mb-8 max-w-3xl text-pretty text-lg font-normal leading-relaxed text-text-secondary sm:text-xl lg:text-2xl"
+    >
+        {hero.tagline}
+    </p>
+
+    <div class="flex flex-wrap items-center gap-3 pt-1 sm:gap-4">
+        <a
+            href={hero.primaryCta.href}
+            class="inline-flex items-center gap-2 rounded bg-text-primary px-6 py-3.5 text-sm font-medium text-white shadow-sm transition-colors hover:bg-accent"
+        >
+            <span>{hero.primaryCta.label}</span>
+            <Icon name={hero.primaryCta.icon} size={18} />
+        </a>
+        <a
+            href={hero.secondaryCta.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded border border-surface-border bg-surface-card px-5 py-3.5 text-sm font-medium text-text-primary shadow-xs transition-colors hover:border-accent hover:text-accent"
+        >
+            <span>{hero.secondaryCta.label}</span>
+            <Icon name={hero.secondaryCta.icon} size={17} />
+        </a>
+    </div>
+</section>

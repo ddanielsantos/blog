@@ -1,0 +1,25 @@
+---
+import { manifesto } from "../data/site";
+---
+
+<section aria-labelledby="section-sobre-title" id="sobre" class="scroll-mt-24 border-t border-surface-border pt-16">
+  <div class="grid grid-cols-1 items-start gap-8 md:grid-cols-12 lg:gap-12">
+    <div class="md:col-span-4">
+      <span class="mb-2 block text-[13px] font-bold uppercase tracking-wider text-accent">
+        {manifesto.kicker}
+      </span>
+      <h2
+        id="section-sobre-title"
+        class="font-serif text-2xl font-medium leading-snug text-text-primary sm:text-3xl"
+      >
+        {manifesto.title}
+      </h2>
+    </div>
+    <div class="space-y-6 text-base leading-relaxed text-text-secondary sm:text-lg md:col-span-8">
+      <p class="text-lg font-medium leading-relaxed text-text-primary sm:text-xl">
+        {manifesto.lead}
+      </p>
+      <p>{manifesto.body}</p>
+    </div>
+  </div>
+</section>

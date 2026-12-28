@@ -1,20 +1,33 @@
 ---
-import Layout from "@layouts/layout.astro";
-import Link from "@components/link.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import Hero from "../components/Hero.astro";
+import Manifesto from "../components/Manifesto.astro";
+import Skills from "../components/Skills.astro";
+import Contact from "../components/Contact.astro";
+import SiteFooter from "../components/SiteFooter.astro";
 ---
 
-<Layout>
-    <div class="flex flex-col gap-6">
-        <p class="text-zinc-800 dark:text-zinc-200">sou o daniel santos e esse é o meu website</p>
-        <ul class="space-y-1 text-zinc-700 dark:text-zinc-300">
-            <li>gosto de web, tooling/dx, automações e etc</li>
-            <li>$0 MRR</li>
-            <li>preso dentro do vim</li>
-            <li>preso no tutorial hell</li>
-        </ul>
+<BaseLayout>
+    <a
+        href="#conteudo"
+        class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-60 focus:rounded focus:bg-text-primary focus:px-4 focus:py-2.5 focus:text-sm focus:text-white"
+    >
+        Pular para o conteúdo
+    </a>
 
-        <div class="flex flex-col gap-3">
-            <Link href="/blog">ir para o blog</Link>
+    <SiteHeader />
+
+    <main id="conteudo" class="w-full grow">
+        <div
+            class="mx-auto flex w-full max-w-5xl flex-col gap-20 px-4 py-12 sm:px-6 lg:gap-28 lg:px-8 lg:py-20"
+        >
+            <Hero />
+            <Manifesto />
+            <Skills />
+            <Contact />
         </div>
-    </div>
-</Layout>
+    </main>
+
+    <SiteFooter />
+</BaseLayout>

@@ -1,0 +1,57 @@
+---
+import { specialties, pillars } from "../data/site";
+import Icon from "./Icon.astro";
+---
+
+<section aria-labelledby="section-esp-title" id="especialidades" class="scroll-mt-24 border-t border-surface-border pt-16">
+  <div class="mb-10 flex flex-col justify-between gap-3 md:flex-row md:items-end">
+    <div>
+      <span class="mb-2 block text-[13px] font-bold uppercase tracking-wider text-accent">
+        {specialties.kicker}
+      </span>
+      <h2
+        id="section-esp-title"
+        class="font-serif text-3xl font-normal text-text-primary sm:text-4xl"
+      >
+        {specialties.title}
+      </h2>
+    </div>
+    <p class="text-sm font-medium text-text-muted">{specialties.note}</p>
+  </div>
+
+  <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+    {
+      pillars.map((pillar) => (
+        <article class="flex flex-col justify-between rounded-lg border border-surface-border bg-surface-card p-7 shadow-sm transition-all duration-200 hover:border-border-hover hover:shadow-md">
+          <div>
+            <div
+              aria-hidden="true"
+              class="mb-5 flex h-10 w-10 items-center justify-center rounded border border-surface-border bg-surface-subtle text-accent"
+            >
+              <Icon name={pillar.icon} size={22} />
+            </div>
+            <span class="text-xs font-bold uppercase tracking-wider text-accent">{pillar.kicker}</span>
+            <h3 class="mb-3 mt-1 font-serif text-2xl font-medium text-text-primary">
+              {pillar.title}
+            </h3>
+            <p class="mb-6 text-sm leading-relaxed text-text-secondary">{pillar.description}</p>
+          </div>
+          <div>
+            <div class="mb-2.5 text-xs font-semibold uppercase tracking-wider text-text-muted">
+              {pillar.tagsLabel}
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              {
+                pillar.tags.map((tag) => (
+                  <span class="rounded border border-pill-border bg-pill-bg px-2.5 py-1 text-xs font-semibold text-pill-text">
+                    {tag}
+                  </span>
+                ))
+              }
+            </div>
+          </div>
+        </article>
+      ))
+    }
+  </div>
+</section>
