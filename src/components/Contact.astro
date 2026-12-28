@@ -1,0 +1,215 @@
+---
+import { contact } from "../data/site";
+import Icon from "./Icon.astro";
+
+const ids = {
+    btn: "copy-email-btn",
+    label: "copy-email-label",
+    iconCopy: "copy-email-icon",
+    iconCheck: "copy-email-icon-check",
+    toast: "copy-toast",
+};
+---
+
+<section
+    aria-labelledby="section-contato-title"
+    id="contato"
+    class="scroll-mt-24 border-t border-surface-border pt-16"
+>
+    <div class="mb-10 max-w-2xl">
+        <span
+            class="mb-2 block text-[13px] font-bold uppercase tracking-wider text-accent"
+        >
+            {contact.kicker}
+        </span>
+        <h2
+            id="section-contato-title"
+            class="mb-4 font-serif text-4xl font-normal tracking-tight text-text-primary sm:text-5xl"
+        >
+            {contact.title}
+        </h2>
+        <p
+            class="text-base font-normal leading-relaxed text-text-secondary sm:text-lg"
+        >
+            {contact.intro}
+        </p>
+    </div>
+
+    <!-- Tabela tipográfica de acesso rápido -->
+    <div
+        class="divide-y divide-surface-border overflow-hidden rounded-lg border border-surface-border bg-surface-card shadow-sm"
+    >
+        {
+            contact.rows.map((row) =>
+                row.isEmail ? (
+                    <div class="group flex flex-col justify-between gap-3 p-5 transition-colors hover:bg-surface-subtle sm:flex-row sm:items-center sm:gap-4 sm:px-7 sm:py-5">
+                        <div class="flex flex-col gap-1 sm:flex-row sm:items-center sm:gap-6">
+                            <span class="w-20 text-xs font-bold uppercase tracking-wider text-text-muted">
+                                {row.label}
+                            </span>
+                            <a
+                                href={row.href}
+                                class="inline-block rounded font-serif text-lg font-medium text-text-primary transition-colors group-hover:text-accent sm:text-xl"
+                            >
+                                {row.value}
+                            </a>
+                        </div>
+                        <div class="flex items-center gap-3 self-end sm:self-auto">
+                            <button
+                                id={ids.btn}
+                                type="button"
+                                title="Copiar e-mail"
+                                class="copy-btn inline-flex min-h-11 items-center gap-1.5 rounded border border-surface-border bg-surface-subtle px-3 py-1.5 text-xs font-semibold text-text-secondary transition-colors hover:border-border-hover hover:bg-pill-bg"
+                            >
+                                <Icon id={ids.iconCopy} name="copy" size={16} />
+                                <Icon
+                                    id={ids.iconCheck}
+                                    name="check"
+                                    size={16}
+                                    class="hidden"
+                                />
+                                <span id={ids.label}>{contact.copyLabel}</span>
+                            </button>
+                            <a
+                                href={row.href}
+                                class="inline-flex min-h-11 items-center gap-1.5 rounded py-1.5 text-sm font-medium text-text-secondary transition-colors group-hover:text-accent"
+                            >
+                                <span class="hidden text-xs font-semibold uppercase tracking-wider text-text-muted group-hover:text-accent sm:inline">
+                                    {row.description}
+                                </span>
+                                <Icon
+                                    name="arrow-right"
+                                    size={18}
+                                    class="transform transition-transform group-hover:translate-x-0.5"
+                                />
+                            </a>
+                        </div>
+                    </div>
+                ) : (
+                    <a
+                        href={row.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="group flex min-h-14 items-center justify-between gap-3 p-5 transition-colors hover:bg-surface-subtle sm:px-7 sm:py-5"
+                    >
+                        <div class="flex flex-col gap-1 sm:flex-row sm:items-center sm:gap-6">
+                            <span class="w-20 text-xs font-bold uppercase tracking-wider text-text-muted">
+                                {row.label}
+                            </span>
+                            <span class="font-serif text-lg font-medium text-text-primary transition-colors group-hover:text-accent sm:text-xl">
+                                {row.value}
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-2 text-sm font-medium text-text-secondary transition-colors group-hover:text-accent">
+                            <span class="hidden text-xs font-semibold uppercase tracking-wider text-text-muted group-hover:text-accent sm:inline">
+                                {row.description}
+                            </span>
+                            <Icon
+                                name="arrow-up-right"
+                                size={17}
+                                class="transform transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                            />
+                        </div>
+                    </a>
+                ),
+            )
+        }
+    </div>
+
+    <div
+        class="mt-5 flex flex-col justify-between gap-3 text-sm text-text-secondary sm:flex-row sm:items-center"
+    >
+        <span>{contact.footerNote}</span>
+        <div class="inline-flex items-center gap-2">
+            <span aria-hidden="true" class="h-2 w-2 rounded-full bg-accent"
+            ></span>
+            <span
+                class="text-xs font-bold uppercase tracking-wider text-text-muted"
+                >{contact.timezone}</span
+            >
+        </div>
+    </div>
+
+    <!-- Toast de confirmação (aria-live) -->
+    <div
+        id={ids.toast}
+        role="status"
+        aria-live="polite"
+        class="pointer-events-none fixed bottom-6 left-1/2 z-50 flex -translate-x-1/2 translate-y-16 items-center gap-2.5 rounded-lg bg-text-primary px-4 py-3 text-sm text-white opacity-0 shadow-lg transition-all duration-300 ease-out sm:left-auto sm:right-6 sm:translate-x-0"
+    >
+        <Icon name="check-circle" size={18} class="text-accent-soft" />
+        <span>{contact.copyToast}</span>
+    </div>
+</section>
+
+<script>
+    const copyBtn = document.getElementById("copy-email-btn");
+    const copyLabel = document.getElementById("copy-email-label");
+    const copyIcon = document.getElementById("copy-email-icon");
+    const checkIcon = document.getElementById("copy-email-icon-check");
+    const toast = document.getElementById("copy-toast");
+    const emailToCopy = "daniel@ddaniel.me";
+
+    let hideTimer: number | undefined;
+
+    function setCopiedState(copied: boolean) {
+        if (!copyBtn || !copyLabel || !copyIcon || !checkIcon) return;
+        copyLabel.textContent = copied ? "Copiado!" : "Copiar";
+        copyIcon.classList.toggle("hidden", copied);
+        checkIcon.classList.toggle("hidden", !copied);
+        copyBtn.classList.toggle("is-copied", copied);
+    }
+
+    function showToast() {
+        if (!toast) return;
+        toast.classList.remove(
+            "translate-y-16",
+            "opacity-0",
+            "pointer-events-none",
+        );
+        window.clearTimeout(hideTimer);
+        hideTimer = window.setTimeout(() => {
+            toast.classList.add(
+                "translate-y-16",
+                "opacity-0",
+                "pointer-events-none",
+            );
+            setCopiedState(false);
+        }, 3000);
+    }
+
+    async function copyToClipboard(text: string): Promise<boolean> {
+        if (navigator.clipboard && window.isSecureContext) {
+            try {
+                await navigator.clipboard.writeText(text);
+                return true;
+            } catch {
+                // contexto seguro falhou — tenta fallback abaixo
+            }
+        }
+        try {
+            const textarea = document.createElement("textarea");
+            textarea.value = text;
+            textarea.setAttribute("readonly", "");
+            textarea.style.position = "fixed";
+            textarea.style.opacity = "0";
+            document.body.appendChild(textarea);
+            textarea.select();
+            const ok = document.execCommand("copy");
+            textarea.remove();
+            return ok;
+        } catch {
+            return false;
+        }
+    }
+
+    copyBtn?.addEventListener("click", async () => {
+        const ok = await copyToClipboard(emailToCopy);
+        if (!ok) {
+            console.error("Falha ao copiar e-mail.");
+            return;
+        }
+        setCopiedState(true);
+        showToast();
+    });
+</script>

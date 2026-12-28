@@ -1,0 +1,26 @@
+---
+import { site, nav } from "../data/site";
+---
+
+<footer class="mt-16 w-full border-t border-surface-border bg-surface-subtle py-10">
+  <div
+    class="mx-auto flex w-full max-w-5xl flex-col items-center justify-between gap-4 px-4 text-sm text-text-secondary sm:flex-row sm:px-6 lg:px-8"
+  >
+    <div class="flex flex-wrap items-center justify-center gap-2 text-center sm:text-left">
+      <span class="font-semibold text-text-primary">
+        {site.brand.root}{site.brand.dot}{site.brand.tld}
+      </span>
+      <span aria-hidden="true">—</span>
+      <span>© {site.year} {site.legal}. Todos os direitos reservados.</span>
+    </div>
+    <nav aria-label="Navegação do rodapé" class="flex items-center gap-6 text-sm">
+      {
+        nav.map((item) => (
+          <a href={item.href} class="rounded transition-colors hover:text-accent">
+            {item.label}
+          </a>
+        ))
+      }
+    </nav>
+  </div>
+</footer>

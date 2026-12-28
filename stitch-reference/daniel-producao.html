@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Daniel — Staff Software Engineer</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface": "#FAF7F2",
+            "surface-card": "#FFFFFF",
+            "surface-subtle": "#F4EFE8",
+            "surface-border": "#DDD6CC",
+            "border-hover": "#C8BDB0",
+            "text-primary": "#181614",
+            "text-secondary": "#2A2724",
+            "text-muted": "#57524C",
+            "accent": "#8D3A1B",
+            "accent-soft": "#FDEAE2",
+            "accent-hover": "#742C12",
+            "pill-bg": "#ECE7DE",
+            "pill-border": "#D9D2C5",
+            "pill-text": "#252321"
+          },
+          fontFamily: {
+            serif: ["Playfair Display", "Georgia", "serif"],
+            sans: ["Plus Jakarta Sans", "system-ui", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        background-color: #FAF7F2;
+        color: #181614;
+      }
+      ::selection {
+        background-color: #FDEAE2;
+        color: #8D3A1B;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface font-sans text-text-primary antialiased selection:bg-accent-soft selection:text-accent min-h-screen flex flex-col">
+<!-- Header / Navigation -->
+<header class="fixed top-0 left-0 w-full z-40 bg-[#FAF7F2]/95 backdrop-blur-md border-b border-surface-border transition-all">
+<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+<div class="flex items-center gap-3 sm:gap-4 flex-wrap">
+<a class="font-serif text-2xl font-semibold tracking-tight text-text-primary hover:text-accent transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded" href="#">
+          ddaniel<span class="text-accent font-serif">.</span>me
+        </a>
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-surface-subtle border border-surface-border rounded-full shadow-2xs">
+<span aria-hidden="true" class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+<span class="text-[11px] sm:text-xs font-semibold tracking-wide text-text-secondary uppercase">Disponível para novos projetos</span>
+</div>
+</div>
+<nav aria-label="Navegação Principal" class="flex items-center gap-4 sm:gap-8 shrink-0">
+<a class="text-sm font-medium text-text-secondary hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent py-1 transition-colors" href="#sobre">Sobre</a>
+<a class="text-sm font-medium text-text-secondary hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent py-1 transition-colors" href="#especialidades">Especialidades</a>
+<a class="text-sm font-medium text-text-secondary hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent py-1 transition-colors" href="#contato">Contato</a>
+</nav>
+</div>
+</header>
+<!-- Main Container -->
+<main class="w-full flex-grow pt-20">
+<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20 flex flex-col gap-20 lg:gap-28">
+<!-- HERO SECTION -->
+<section aria-labelledby="hero-title" class="pt-6 sm:pt-10 flex flex-col items-start">
+<!-- Status / Eyebrow pill -->
+<div class="inline-flex items-center gap-2.5 mb-6 text-xs sm:text-sm font-medium text-text-secondary">
+<span aria-hidden="true" class="w-2 h-2 rounded-full bg-accent"></span>
+<span>Engenharia de Software &amp; Arquitetura de Sistemas · São Paulo / Remoto</span>
+</div>
+<!-- Grand Editorial Headline -->
+<h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-normal tracking-tight text-text-primary mb-6 leading-[1.1]" id="hero-title">
+          Hi, I’m Daniel<span class="text-accent italic font-serif">.</span>
+</h1>
+<!-- High-Contrast Introduction (No buzzwords) -->
+<p class="text-lg sm:text-xl lg:text-2xl text-text-secondary max-w-3xl leading-relaxed font-normal mb-8 text-pretty">
+          Staff Software Engineer especializado em arquitetura de sistemas distribuídos de alta escala, infraestrutura resiliente e interfaces refinadas focadas na experiência do usuário.
+        </p>
+<!-- CTAs / Direct Actions -->
+<div class="flex flex-wrap items-center gap-3 sm:gap-4 pt-1">
+<a class="inline-flex items-center gap-2 px-6 py-3.5 rounded bg-text-primary text-white font-medium text-sm hover:bg-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent transition-colors shadow-sm cursor-pointer" href="#contato">
+<span>Iniciar contato</span>
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">arrow_downward</span>
+</a>
+<a class="inline-flex items-center gap-2 px-5 py-3.5 rounded border border-surface-border bg-surface-card text-text-primary font-medium text-sm hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent transition-colors shadow-xs" href="https://linkedin.com/in/ddaniel" rel="noopener noreferrer" target="_blank">
+<span>LinkedIn</span>
+<span aria-hidden="true" class="material-symbols-outlined text-[17px]">north_east</span>
+</a>
+</div>
+</section>
+<!-- SECTION: SOBRE / MANIFESTO CLARO -->
+<section aria-labelledby="section-sobre-title" class="border-t border-surface-border pt-16 scroll-mt-24" id="sobre">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 items-start">
+<div class="md:col-span-4">
+<span class="text-[13px] font-bold tracking-wider uppercase text-accent block mb-2">Visão &amp; Atuação</span>
+<h2 class="font-serif text-2xl sm:text-3xl font-medium text-text-primary leading-snug" id="section-sobre-title">
+              Prática, solidez e atenção aos detalhes.
+            </h2>
+</div>
+<div class="md:col-span-8 space-y-6 text-base sm:text-lg text-text-secondary leading-relaxed">
+<p class="font-medium text-text-primary text-lg sm:text-xl leading-relaxed">
+              Engenheiro de software sênior com mais de uma década projetando sistemas resilientes, pipelines de dados de alta vazão e interfaces com alto rigor visual e técnico. Minha abordagem une solidez de infraestrutura e obsessão pela velocidade e ergonomia para quem desenvolve e quem consome o produto.
+            </p>
+<p>
+              Acredito na simplicidade arquitetural que viabiliza manutenção a longo prazo, escolhas tecnológicas sustentáveis para o negócio e na entrega previsível de software robusto — da topologia de rede ao menor detalhe da interface.
+            </p>
+</div>
+</div>
+</section>
+<!-- SECTION: DOMÍNIOS & COMPETÊNCIAS (Cards destacados) -->
+<section aria-labelledby="section-esp-title" class="border-t border-surface-border pt-16 scroll-mt-24" id="especialidades">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-3">
+<div>
+<span class="text-[13px] font-bold tracking-wider uppercase text-accent block mb-2">Áreas de Atuação</span>
+<h2 class="font-serif text-3xl sm:text-4xl font-normal text-text-primary" id="section-esp-title">
+              Competências &amp; Domínios Técnicos
+            </h2>
+</div>
+<p class="text-sm font-medium text-text-muted">Soluções completas de ponta a ponta</p>
+</div>
+<!-- 3 Columns Desktop Grid / Responsive Mobile Stack -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card 01: Systems -->
+<div class="flex flex-col justify-between bg-surface-card rounded-lg p-7 border border-surface-border hover:border-border-hover transition-all duration-200 shadow-sm hover:shadow-md">
+<div>
+<div aria-hidden="true" class="w-10 h-10 rounded bg-surface-subtle border border-surface-border flex items-center justify-center text-accent mb-5">
+<span class="material-symbols-outlined text-[22px]">dns</span>
+</div>
+<span class="text-xs font-bold uppercase tracking-wider text-accent">01 / Backend &amp; Infra</span>
+<h3 class="font-serif text-2xl font-medium text-text-primary mt-1 mb-3">
+                Arquitetura &amp; Sistemas Críticos
+              </h3>
+<p class="text-sm text-text-secondary leading-relaxed mb-6">
+                Sistemas distribuídos, mensageria de alta taxa, tolerância a falhas, topologia cloud e serviços de baixa latência.
+              </p>
+</div>
+<div>
+<div class="text-xs font-semibold text-text-muted uppercase tracking-wider mb-2.5">Tecnologias-chave</div>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">Kafka</span>
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">Kubernetes</span>
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">PostgreSQL</span>
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">Redis</span>
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">Go</span>
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">Docker</span>
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">AWS / GCP</span>
+</div>
+</div>
+</div>
+<!-- Card 02: Platform & Languages -->
+<div class="flex flex-col justify-between bg-surface-card rounded-lg p-7 border border-surface-border hover:border-border-hover transition-all duration-200 shadow-sm hover:shadow-md">
+<div>
+<div aria-hidden="true" class="w-10 h-10 rounded bg-surface-subtle border border-surface-border flex items-center justify-center text-accent mb-5">
+<span class="material-symbols-outlined text-[22px]">code</span>
+</div>
+<span class="text-xs font-bold uppercase tracking-wider text-accent">02 / Engenharia &amp; Qualidade</span>
+<h3 class="font-serif text-2xl font-medium text-text-primary mt-1 mb-3">
+                Plataforma &amp; Eficiência Técnica
+              </h3>
+<p class="text-sm text-text-secondary leading-relaxed mb-6">
+                Arquitetura orientada a eventos, tipagem estrita, concorrência idiomática, observabilidade completa e automação de entrega.
+              </p>
+</div>
+<div>
+<div class="text-xs font-semibold text-text-muted uppercase tracking-wider mb-2.5">Linguagens &amp; Plataforma</div>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">Go</span>
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">Rust</span>
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">TypeScript</span>
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">Node.js</span>
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">Python</span>
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">OpenTelemetry</span>
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">SQL</span>
+</div>
+</div>
+</div>
+<!-- Card 03: Product & Interface -->
+<div class="flex flex-col justify-between bg-surface-card rounded-lg p-7 border border-surface-border hover:border-border-hover transition-all duration-200 shadow-sm hover:shadow-md">
+<div>
+<div aria-hidden="true" class="w-10 h-10 rounded bg-surface-subtle border border-surface-border flex items-center justify-center text-accent mb-5">
+<span class="material-symbols-outlined text-[22px]">auto_awesome_motion</span>
+</div>
+<span class="text-xs font-bold uppercase tracking-wider text-accent">03 / Produto &amp; Interface</span>
+<h3 class="font-serif text-2xl font-medium text-text-primary mt-1 mb-3">
+                Design Systems &amp; Superfície
+              </h3>
+<p class="text-sm text-text-secondary leading-relaxed mb-6">
+                Construção de design systems modulares, acessibilidade WCAG, performance de renderização a 60fps e arquiteturas de frontend escaláveis.
+              </p>
+</div>
+<div>
+<div class="text-xs font-semibold text-text-muted uppercase tracking-wider mb-2.5">Ferramentas de Interface</div>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">React</span>
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">Next.js</span>
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">TypeScript</span>
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">Tailwind CSS</span>
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">Web Performance</span>
+<span class="px-2.5 py-1 bg-pill-bg text-pill-text border border-pill-border text-xs font-semibold rounded">WCAG AA</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION: CONTATO / DIRECT INQUIRY -->
+<section aria-labelledby="section-contato-title" class="border-t border-surface-border pt-16 scroll-mt-24" id="contato">
+<div class="max-w-2xl mb-10">
+<span class="text-[13px] font-bold tracking-wider uppercase text-accent block mb-2">Contato &amp; Presença</span>
+<h2 class="font-serif text-4xl sm:text-5xl font-normal text-text-primary tracking-tight mb-4" id="section-contato-title">
+            Let’s connect<span class="text-accent italic font-serif">.</span>
+</h2>
+<p class="text-base sm:text-lg text-text-secondary leading-relaxed font-normal">
+            Seja para liderança técnica, consultoria em arquitetura distribuída ou projetos especiais — minha caixa de entrada está sempre aberta para boas conversas.
+          </p>
+</div>
+<!-- Contact Rows with Accessible Targets & Quick Copy Action -->
+<div class="bg-surface-card rounded-lg border border-surface-border overflow-hidden shadow-sm divide-y divide-surface-border">
+<!-- Contact Row: Email with direct action & copy trigger -->
+<div class="group flex flex-col sm:flex-row sm:items-center justify-between p-5 sm:px-7 sm:py-5 hover:bg-surface-subtle transition-colors gap-3 sm:gap-4">
+<div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-6">
+<span class="text-xs font-bold uppercase tracking-wider text-text-muted w-20">E-mail</span>
+<a class="font-serif text-lg sm:text-xl font-medium text-text-primary group-hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded transition-colors inline-block" href="mailto:daniel@ddaniel.me">
+                daniel@ddaniel.me
+              </a>
+</div>
+<div class="flex items-center gap-3 self-end sm:self-auto">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded text-xs font-semibold text-text-secondary bg-surface-subtle hover:bg-pill-bg border border-surface-border hover:border-border-hover transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent min-h-[36px]" id="copy-email-btn" title="Copiar e-mail" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[16px]" id="copy-icon">content_copy</span>
+<span id="copy-text">Copiar</span>
+</button>
+<a class="inline-flex items-center gap-1.5 text-text-secondary group-hover:text-accent font-medium text-sm py-1.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded min-h-[36px]" href="mailto:daniel@ddaniel.me">
+<span class="hidden sm:inline text-xs font-semibold uppercase tracking-wider text-text-muted group-hover:text-accent">Enviar mensagem</span>
+<span aria-hidden="true" class="material-symbols-outlined text-[18px] transform group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Contact Row: GitHub -->
+<a class="group flex items-center justify-between p-5 sm:px-7 sm:py-5 hover:bg-surface-subtle transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent min-h-[56px]" href="https://github.com/ddaniel" rel="noopener noreferrer" target="_blank">
+<div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-6">
+<span class="text-xs font-bold uppercase tracking-wider text-text-muted w-20">Código</span>
+<span class="font-serif text-lg sm:text-xl font-medium text-text-primary group-hover:text-accent transition-colors">
+                github.com/ddaniel
+              </span>
+</div>
+<div class="flex items-center gap-2 text-text-secondary group-hover:text-accent font-medium text-sm">
+<span class="hidden sm:inline text-xs font-semibold uppercase tracking-wider text-text-muted group-hover:text-accent">Repositórios</span>
+<span aria-hidden="true" class="material-symbols-outlined text-[17px] transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-transform">north_east</span>
+</div>
+</a>
+<!-- Contact Row: Bluesky -->
+<a class="group flex items-center justify-between p-5 sm:px-7 sm:py-5 hover:bg-surface-subtle transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent min-h-[56px]" href="https://bsky.app" rel="noopener noreferrer" target="_blank">
+<div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-6">
+<span class="text-xs font-bold uppercase tracking-wider text-text-muted w-20">Social</span>
+<span class="font-serif text-lg sm:text-xl font-medium text-text-primary group-hover:text-accent transition-colors">
+                @ddaniel.bsky.social
+              </span>
+</div>
+<div class="flex items-center gap-2 text-text-secondary group-hover:text-accent font-medium text-sm">
+<span class="hidden sm:inline text-xs font-semibold uppercase tracking-wider text-text-muted group-hover:text-accent">Rede</span>
+<span aria-hidden="true" class="material-symbols-outlined text-[17px] transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-transform">north_east</span>
+</div>
+</a>
+<!-- Contact Row: LinkedIn -->
+<a class="group flex items-center justify-between p-5 sm:px-7 sm:py-5 hover:bg-surface-subtle transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent min-h-[56px]" href="https://linkedin.com/in/ddaniel" rel="noopener noreferrer" target="_blank">
+<div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-6">
+<span class="text-xs font-bold uppercase tracking-wider text-text-muted w-20">Rede</span>
+<span class="font-serif text-lg sm:text-xl font-medium text-text-primary group-hover:text-accent transition-colors">
+                linkedin.com/in/ddaniel
+              </span>
+</div>
+<div class="flex items-center gap-2 text-text-secondary group-hover:text-accent font-medium text-sm">
+<span class="hidden sm:inline text-xs font-semibold uppercase tracking-wider text-text-muted group-hover:text-accent">Perfil</span>
+<span aria-hidden="true" class="material-symbols-outlined text-[17px] transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-transform">north_east</span>
+</div>
+</a>
+</div>
+<!-- Note below contact list -->
+<div class="mt-5 flex flex-col sm:flex-row sm:items-center justify-between text-sm text-text-secondary gap-3">
+<span>São Paulo / Remoto · Resposta habitual em até 24h úteis</span>
+<div class="inline-flex items-center gap-2">
+<span aria-hidden="true" class="w-2 h-2 rounded-full bg-accent"></span>
+<span class="text-xs font-bold uppercase tracking-wider text-text-muted">Horário de Brasília (UTC-3)</span>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- FOOTER -->
+<footer class="w-full bg-surface-subtle border-t border-surface-border mt-16 py-10">
+<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-text-secondary">
+<div class="flex items-center gap-2 text-center sm:text-left">
+<span class="font-semibold text-text-primary">ddaniel.me</span>
+<span aria-hidden="true">—</span>
+<span>© 2025 Daniel. Todos os direitos reservados.</span>
+</div>
+<div class="flex items-center gap-6 text-sm">
+<a class="hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent transition-colors" href="#sobre">Sobre</a>
+<a class="hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent transition-colors" href="#especialidades">Especialidades</a>
+<a class="hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent transition-colors" href="#contato">Contato</a>
+</div>
+</div>
+</footer>
+<!-- Toast Notification for Copy Email -->
+<div aria-live="polite" class="fixed bottom-6 right-6 z-50 transform translate-y-16 opacity-0 pointer-events-none transition-all duration-300 ease-out bg-text-primary text-white text-sm px-4 py-3 rounded shadow-lg flex items-center gap-2.5" id="toast" role="status">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px] text-accent-soft">check_circle</span>
+<span>E-mail copiado para a área de transferência!</span>
+</div>
+<script>
+    // Copy to clipboard with Toast Notification
+    const copyBtn = document.getElementById('copy-email-btn');
+    const copyText = document.getElementById('copy-text');
+    const copyIcon = document.getElementById('copy-icon');
+    const toast = document.getElementById('toast');
+    const emailToCopy = 'daniel@ddaniel.me';
+
+    if (copyBtn) {
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(emailToCopy);
+          
+          // Button state
+          copyText.textContent = 'Copiado!';
+          copyIcon.textContent = 'check';
+          copyBtn.classList.add('text-accent', 'border-accent');
+
+          // Toast show
+          toast.classList.remove('translate-y-16', 'opacity-0', 'pointer-events-none');
+          toast.classList.add('translate-y-0', 'opacity-100');
+
+          setTimeout(() => {
+            copyText.textContent = 'Copiar';
+            copyIcon.textContent = 'content_copy';
+            copyBtn.classList.remove('text-accent', 'border-accent');
+            
+            toast.classList.remove('translate-y-0', 'opacity-100');
+            toast.classList.add('translate-y-16', 'opacity-0', 'pointer-events-none');
+          }, 3000);
+        } catch (err) {
+          console.error('Falha ao copiar:', err);
+        }
+      });
+    }
+  </script>
+</body></html>
